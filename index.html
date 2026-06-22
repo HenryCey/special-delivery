@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Special Delivery</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==========================
+         LANDING SCREEN
+    =========================== -->
+
+    <section id="landing" class="screen active">
+
+        <div class="container">
+
+            <p class="label">
+                CONFIDENTIAL DELIVERY
+            </p>
+
+            <h1>
+                SPECIAL DELIVERY
+            </h1>
+
+            <p class="subtitle">
+                Prepared Exclusively For
+            </p>
+
+            <h2>
+                Glory Ihuoma Ejiogu
+            </h2>
+
+            <p class="nickname">
+                also known as
+            </p>
+
+            <h3>
+                Splendour
+            </h3>
+
+            <button id="beginBtn">
+                Begin Verification
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         VERIFICATION SCREEN
+    =========================== -->
+
+    <section id="verification" class="screen">
+
+        <div class="container">
+
+            <p class="label">
+                Identity Verification
+            </p>
+
+            <h1>
+                Verify Your Identity
+            </h1>
+
+            <p class="subtitle">
+                Enter your date of birth
+            </p>
+
+            <div class="inputs">
+
+                <input
+                    type="text"
+                    id="day"
+                    maxlength="2"
+                    placeholder="DD">
+
+                <input
+                    type="text"
+                    id="month"
+                    maxlength="2"
+                    placeholder="MM">
+
+                <input
+                    type="text"
+                    id="year"
+                    maxlength="4"
+                    placeholder="YYYY">
+
+            </div>
+
+            <button id="verifyBtn">
+                Unlock My Delivery
+            </button>
+
+            <p id="errorMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         LOADING SCREEN
+    =========================== -->
+
+    <section id="loading" class="screen">
+
+        <div class="container">
+
+            <h1>
+                Identity Confirmed
+            </h1>
+
+            <p>
+                Welcome,
+            </p>
+
+            <h2>
+                Splendour
+            </h2>
+
+            <p>
+                Preparing Secure Delivery...
+            </p>
+
+            <div class="progress">
+
+                <div class="progress-bar"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+<!-- ==========================
+     DELIVERY SCREEN
+========================== -->
+
+<section id="delivery" class="screen">
+
+    <div class="container">
+
+        <p class="label">
+            SECURE DELIVERY
+        </p>
+
+        <h1>
+            Your Package Has Arrived
+        </h1>
+
+        <p class="subtitle">
+            Tap the envelope to reveal your delivery.
+        </p>
+
+        <!-- Envelope -->
+
+        <div class="envelope-wrapper">
+
+            <div id="envelope">
+
+                <div class="envelope-flap"></div>
+
+                <div class="envelope-body"></div>
+
+                <div class="seal">
+                    ❤️
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Hidden Files -->
+
+       <div id="deliveryContent" class="letter hidden">
+
+    <div class="letter-paper">
+
+        <p class="letter-label">
+            CONFIDENTIAL DELIVERY
+        </p>
+
+        <h2>
+            Happy Birthday,
+            <br>
+            Splendour ❤️
+        </h2>
+
+        <p class="letter-text">
+            This package contains something prepared
+            specially for you.
+
+            Thank you for being such an amazing person.
+
+            Tap any item below to open it.
+        </p>
+
+        <div class="letter-links">
+
+            <button id="videoBtn">
+
+                🎥 Birthday Message
+
+            </button>
+
+           <button id="pdfBtn">
+
+                📄 Special Delivery
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+    </div>
+
+</section>
+
+
+    <!-- ==========================
+         COMPLETE SCREEN
+    =========================== -->
+
+    <section id="complete" class="screen">
+
+        <div class="container">
+
+            <h1>
+                Delivery Complete
+            </h1>
+
+            <p>
+                Thank you for opening this delivery.
+            </p>
+
+            <h2>
+                Happy Birthday ❤️
+            </h2>
+
+            <h3>
+                Splendour
+            </h3>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+        END SCREEN
+========================== -->
+
+<section id="complete" class="screen">
+
+    <div class="container">
+
+        <p class="label">
+            CONFIDENTIAL DELIVERY
+        </p>
+
+        <h1>
+            END OF FILE
+        </h1>
+
+        <p class="subtitle">
+            Document Successfully Read
+        </p>
+
+        <h2>
+            Happy Birthday ❤️
+        </h2>
+
+        <h3>
+            Splendour
+        </h3>
+
+        <p
+            style="
+            margin-top:25px;
+            line-height:1.9;
+            color:#666;
+            ">
+
+            Thank you for taking this little journey.
+
+            I know this isn't the Manchester United jersey yet...
+
+            but I wanted you to have something to smile about
+            until that arrives.
+
+            You deserve to be celebrated.
+
+            Happy Birthday once again.
+
+        </p>
+
+    </div>
+
+</section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
